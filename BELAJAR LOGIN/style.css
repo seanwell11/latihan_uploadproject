@@ -1,0 +1,13 @@
+.container {
+    border: 2px solid white;
+    border-radius: 50px;
+    padding: 20px;
+    margin: 50px auto;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+body{
+    background-color: darkgray;
+}
